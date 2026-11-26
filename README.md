@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Saliha! 👋
 
-<!--
-**salihafiaz/salihafiaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Technology Management | Business Analytics
 
-Here are some ideas to get you started:
+I'm a Bachelor of Commerce student at the University of Alberta, passionate about leveraging technology and strategic thinking to solve business challenges and improve organizational performance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 University of Alberta | Expected Graduation: April 2027
+- 📊 Major in Business Technology Management
+- 📈 Minor in Business Analytics
+- 💼 Vice President Academic | Business Students' Association
+- 💻 Vice President Marketing | Blueprint
+- 📚 Teaching Assistant | Management Information Systems
+
+## Technical Skills
+
+- Microsoft Excel & VBA
+- SQL
+- Power BI
+- Tableau
+- R
+- ForecastX
+- Data Visualization
+
+## Featured Projects
+
+- Business Transformation & Technology Strategy
+- Excel VBA Forecasting Automation
+- Sephora Data Analytics & Database Design
+- Business Intelligence Dashboards
+- SQL Business Analysis
+
+## Areas of Interest
+
+Business Transformation | Data Analytics | Technology Consulting | Process Automation | Business Strategy
+
+## Let's Connect!
+
+📍 Edmonton, Alberta, Canada
+
+📧 fiaz1@ualberta.ca
